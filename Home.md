@@ -2,21 +2,22 @@
 
 # By: Audley Smith & Stephen Woolums
 # Summary
-In this lab, we built basic op-amp circuits to learn aobut their function.
+In this lab, we built basic op-amp circuits to learn about their function.
 # Materials
-Materials used where the soldering iron and tin, the Sparkfun chassis plates, wheels, line follower boards, and battery pack as well as wires, two bread boards, and an Arduino.
+Materials used were:
+* An op-amp
+* two potentiometers (1K, 10K)
+* eight resistors (8.2K, 1K, 2-68K, 150K, 270K, 330K, 1.5M)
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
+1. We assembled the inital circuit.
 2. This is step 2.
 3. This is step 3.
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+The multimeter used was a Fluke DMM.
 # Test Procedures
-How did you test the system to get your results
+After a circuit was built we measured the voltage over the resistor on the op-amp, and measured the voltage from the resistor on the op-amp to the ground.
 # Test Results
 What are your results?
 # Discussion
